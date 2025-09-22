@@ -1,0 +1,384 @@
+Datasheet
+HP ProBook 440 14 inch G11 Notebook
+PC
+Performance to stay productive from anywhere
+The HP ProBook 440 14-inch laptop provides growing businesses with commercial-grade
+performance, multi-layered endpoint security , and durability in an easily upgradeable design.
+Powered by the latest Intel® processor  and long battery life, this feature-rich PC is well-equipped for
+long-term productivity and helps enable hybrid work.
+Designed for hybrid
+productivity
+Adapt to varied workstyles for comfort and
+ease-of-use. With 16:10 aspect ratio on a 14-
+inch display, get a large-screen experience
+within a compact, modern design for
+enhanced productivity, whether working at
+home or in the office.
+Optimized for growing
+business
+Keep up with demanding, deadline-driven
+tasks with the latest Intel® processor  and
+long battery life. Unlock AI-powered
+workflows with NVIDIA discrete graphics
+and meet challenging business
+requirements with upgradeable storage
+and memory.
+Enterprise-level security
+and durability
+Safeguard your business with multi-layered,
+endpoint security features that help
+protect your PC from malware and
+hacking.  This PC undergoes 19 MIL-STD
+tests  for durability and is easily
+serviceable—helping make the most of your
+IT investment.
+Sustainability in action
+Help protect our shared future
+Manufactured with sustainability in mind, this ProBook 440 contains 50 percent post-industrial recycled stamped aluminum in the chassis and 100
+percent sustainably sourced materials in the outer box.
+4
+2
+2
+3 4
+5
+*Product image may differ from actual product
+6
+
+Datasheet HP recommends Windows 11 Pro for business
+HP ProBook 440 14 inch G11 Notebook
+PC
+Featuring
+HP recommends Windows 11 Pro for business
+Work anywhere without compromising on performance with Windows 11  and HP collaboration, security, and connectivity technology.
+Latest Intel® multi-core processor
+Configure your HP ProBook 440’s CPU for the perfect combination of power, snappy performance, and value. The latest Intel® processor  handles
+multiple work tasks smoothly and reliably with multiple processing cores to divide up the work.
+Protected by HP Wolf Security
+HP Wolf Security for Business  creates a hardware-enforced, always-on, resilient defense. From the BIOS to the browser, above, in, and below the
+OS, these constantly evolving solutions help protect your PC from modern threats.
+Make connections that matter
+Let your audience see you clearly with a hybrid work-ready optional 5MP IR camera.  Enjoy the crystal-clear audio tuned by poly studio and AI
+Noise Reduction.
+Smooth graphics performance
+Boost your laptop’s performance with optional NVIDIA® GeForce RTX2050 discrete graphics.  Enable fast execution for your computing,
+multimedia, and AI workloads with enhanced, dedicated next-gen graphics.
+Enhanced viewing experience
+Push the limits of performance with this laptop’s thin and light chassis and 14-inch display. Featuring a 16:10 aspect ratio, allowing you to see more
+vertical content in a surprisingly small footprint while reducing the need to scroll.
+Automatic framing
+Move around a little without losing viewers’ attention during video calls with automatic framing.  The 5MP IR camera and audio follow you as you
+move within the camera’s frame.
+Wireless 4G LTE connectivity
+Stay connected almost anywhere with the optional embedded CAT16 WWAN.  Highly reliable advanced network connectivity helps expand
+connectivity and enhance security.
+A modern universal docking solution
+Quickly transition to desktop productivity with two multi-function USB Type-C® ports. Simply connect with USB-C® cables  from your laptop to
+your displays and other peripherals.
+Easy-carry, modern design
+Carry this laptop in style with a sleek, compact chassis featuring stylish aluminum components. Portable and light for use at home, in the office,
+and all places in between.
+1
+2
+4
+3
+4
+3
+8
+9
+10
+
+Datasheet HP recommends Windows 11 Pro for business
+HP ProBook 440 14 inch G11 Notebook PC
+Technical specifications
+Available Operating
+Systems
+Windows 11 Pro
+Windows 11 Pro Education
+Windows 11 Home – HP recommends Windows 11 Pro for business
+Windows 11 Home Single Language – HP recommends Windows 11 Pro for business
+Windows 11 Pro (Windows 11 Enterprise or Windows 10 Enterprise available with a Volume Licensing Agreement)
+FreeDOS
+Processor family Intel® Core™ Ultra 5 processor
+Intel® Core™ Ultra 7 processor
+Available Processors
+Intel® Core™ Ultra 7 155H (up to 3.8 GHz E-core Max Turbo frequency, up to 4.8 GHz P-core Max Turbo frequency, 24 MB L3 cache, 6 P-
+cores and 8 E-cores, 22 threads)
+Intel® Core™ Ultra 5 125H (up to 3.6 GHz E-core Max Turbo frequency, up to 4.5 GHz P-core Max Turbo frequency, 18 MB L3 cache, 4 P-
+cores and 8 E-cores, 18 threads)
+Intel® Core™ Ultra 7 155U (up to 3.8 GHz E-core Max Turbo frequency, up to 4.8 GHz P-core Max Turbo frequency, 12 MB L3 cache, 2 P-
+cores and 8 E-cores, 14 threads)
+Intel® Core™ Ultra 5 125U (up to 3.6 GHz E-core Max Turbo frequency, up to 4.3 GHz P-core Max Turbo frequency, 12 MB L3 cache, 2 P-
+cores and 8 E-cores, 14 threads)
+Maximum memory 32 GB DDR5-5600 MT/s RAM; (Transfer rates up to 5600 MT/s.)
+Dual channel support.
+Memory slots 2 SODIMM
+Internal storage 512 GB up to 1 TB PCIe® Gen4x4 NVMe™ M.2 SSD
+up to 256 GB PCIe® NVMe™ Value SSD
+Display size (diagonal,
+metric) 35.6 cm (14")
+Display
+14" diagonal, WUXGA (1920 x 1200), IPS, anti-glare, 400 nits, low power, 100% sRGB with HP Eye Ease; 14" diagonal, WUXGA (1920 x 1200),
+IPS, anti-glare, 300 nits, 45% NTSC; 14" diagonal, WUXGA (1920 x 1200), touch, IPS, anti-glare, 300 nits, 45% NTSC; 14" diagonal, WQXGA
+(2560 x 1600), IPS, anti-glare, 500 nits, 100% DCI-P3
+35.6 cm (14") diagonal, WUXGA (1920 x 1200), IPS, anti-glare, 400 nits, low power, 100% sRGB with HP Eye Ease; 35.6 cm (14") diagonal,
+WUXGA (1920 x 1200), IPS, anti-glare, 300 nits, 45% NTSC; 35.6 cm (14") diagonal, WUXGA (1920 x 1200), touch, IPS, anti-glare, 300 nits,
+45% NTSC; 35.6 cm (14") diagonal, WQXGA (2560 x 1600), IPS, anti-glare, 500 nits, 100% DCI-P3
+Available Graphics
+Integrated: Intel® Arc™ Graphics; Intel® Graphics
+Discrete: NVIDIA® GeForce RTX™ 2050 Laptop GPU (4 GB GDDR6 dedicated)
+(Support DX12 and HDMI 2.1.)
+Audio Audio by Poly Studio, dual stereo speakers with discrete amplifiers, integrated dual array microphones
+Ports and connectors
+2 USB Type-C® 20Gbps signaling rate (USB Power Delivery, DisplayPort™ 1.4, HP Sleep and Charge); 2 USB Type-A 5Gbps signaling rate (1
+charging, 1 power); 1 HDMI 2.1; 1 stereo headphone/microphone combo jack; 1 RJ-45 ;
+(HDMI cable sold separately.)
+Input devices Spill-resistant, optional backlit keyboard with DuraKeys ; Clickpad with multi-touch gesture support; Microsoft Precision Touchpad
+Communications
+(Compatible with Miracast-certified devices.); ;
+Intel® Wi-Fi 6E AX211 (2x2) and Bluetooth® 5.3 wireless card; Realtek Wi-Fi 6E RTL8852CE 802.11a/b/g/n/ax (2x2) and Bluetooth® 5.3
+wireless card ;
+Qualcomm® 9205 LTE Cat-M1; HP 4000 4G LTE Advanced Pro
+Camera FHD camera (select models); 5 MP IR camera (select models) 
+Software
+Adobe offer; Buy Office; HP Connection Optimizer; HP Easy Clean ; HP Easy Clean Keyboard Driver; HP MAC Address Manager; Copilot
+in Windows with Copilot key ; HP PC Hardware Diagnostics UEFI; HP PC Hardware Diagnostics Windows; HP Power Manager ; HP
+Privacy Settings; HP Services Scan ; HP Smart Support ; HP Support Assistant ; HSA Fusion for Commercial; HSA Telemetry for
+Commercial; myHP; Miro offer
+Security management
+HP Client Security Manager; HP Sure Admin ; HP Sure Click ; HP Sure Recover Gen6 ; HP Sure Run Gen5 ; HP Sure Sense; HP Sure
+Start Gen7 ; HP Tamper Lock ; Secured-Core PC Enable ; TPM 2.0 Embedded Security Chip (Common Criteria EAL4+ Certified) (FIPS
+140-2 Level 2 Certified); Absolute Persistence Module ; BIOS Update via Network; HP BIOSphere Gen6 ; HP DriveLock and Automatic
+DriveLock; HP Secure Erase ; HP Wake on WLAN; Windows Hello Enhanced SIgn-in Security (ESS) Enable; Security lock slot ; HP
+Endpoint Security Controller (ESC-5)
+Security Software Licenses HP Wolf Pro Security Edition
+Fingerprint reader Fingerprint sensor (select models)
+1
+1
+1
+1
+1
+5
+2,3,4,5
+6
+7
+7
+15,16,17,18,38
+12,44
+13
+14
+15
+41
+19 42
+43 57 21
+22
+27 28 29 30
+31 20 32
+33 34
+35 42
+56
+
+Datasheet HP recommends Windows 11 Pro for business
+HP ProBook 440 14 inch G11 Notebook
+PC
+Technical specifications
+Management features
+HP Client Catalog (download) HP Cloud Recovery  HP Connect for Microsoft Endpoint Manager  HP Client Management Script
+Library (download) HP Driver Packs (download) HP Image Assistant (download) HP Manageability Integration Kit (download)  HP
+Patch Assistant (download)
+Memory card device 1 nano SIM (optional)
+Power 45 W USB Type-C® adapter; 65 W USB Type-C® adapter; HP 100 W USB Type-C® slim adapter; HP 65 W USB Type-C® Halogen-free
+adapter
+Battery type HP Long Life 3-cell, 56 Wh Li-ion polymer ;
+Battery is internal and not replaceable by customer. Serviceable by warranty. Fast charging 50% in 30 minutes.
+Dimensions
+12.54 x 8.83 x 0.43 in (front); 12.54 x 8.83 x 0.67 in (rear); 31.86 x 22.44 x 1.09 cm (front); 31.86 x 22.43 x 1.7 cm (rear); (Front height
+measurement is near the front edge where the chassis bottom cover taper begins. Back height measurement is near the back edge
+where the chassis bottom cover taper ends.);
+2.71 x 17.67 x 12 in 6.9 x 44.9 x 30.5 cm (Package)
+Weight Starting at 3.08 lb; Starting at 1.39 kg;
+(Weight will vary by configuration. Does not include power adapter.)
+Ecolabels EPEAT® registered configurations available; TCO Certified configurations available; EPEAT® Gold registered in the U.S.
+Energy star certified ENERGY STAR® certified
+Certification and
+compliance
+GS Mark; CSA/UL 62368-1; FCC/ICES/CISPR/VCCI; CE Marking; China CCC/SRRC; Taiwan BSMI/NCC; Korea KCC/KC/KES; Ukraine
+NSoC/TEC; EAEU Compliance; Saudi Arabian Compliance; Low blue light; WW RoHS
+Sustainable impact
+specifications
+Low halogen; Bulk packaging available; Molded paper pulp cushion inside box is 100% sustainably sourced and recyclable; Outside
+box and corrugated cushions are 100% sustainably sourced and recyclable; 20% post-consumer recycled plastic; Ocean-bound
+plastic in speaker enclosure and system fan; 50% recycled metal
+Warranty
+1-year warranty and 90 day software limited warranty options depending on country. Batteries have a default one year limited
+warranty. Refer to http://www.hp.com/support/batterywarranty/ for additional battery information. On-site service and extended
+coverage is also available. HP Care Pack Services are optional extended service contracts that go beyond the standard limited
+warranties. To choose the right level of service for your HP product, use the HP Care Pack Services Lookup Tool at:
+http://www.hp.com/go/cpc .
+23 24
+25
+26
+38
+37
+39
+40
+45,46,47,48,49
+
+Datasheet HP recommends Windows 11 Pro for business
+HP ProBook 440 14 inch G11 Notebook PC
+Footnotes
+Messaging Footnotes
+ Not all features are available in all editions or versions of Windows. Systems may require upgraded and/or separately purchased hardware, drivers, software or BIOS update to take full advantage of Windows functionality. Windows is automatically updated and
+enabled. High speed internet and Microsoft account required. ISP fees may apply and additional requirements may apply over time for updates. See http://www.windows.com .
+ Multicore is designed to improve performance of certain software products. Not all customers or software applications will necessarily benefit from use of this technology. Performance and clock frequency will vary depending on application workload and
+your hardware and software configurations. Intel’s numbering, branding and/or naming is not a measurement of higher performance.
+ Optional feature that must be configured at the time of purchase.
+ HP Wolf Security for Business requires Windows 10 and higher, includes various HP security features and is available on HP Pro, Elite, Workstation, and RPOS products. See product details for included security features and OS requirements.
+ MIL-STD testing is not intended to demonstrate fitness for U.S. Department of Defense contract requirements or for military use. Test results are not a guarantee of future performance under these test conditions. Accidental damage requires an optional HP
+Accidental Damage Protection Care Service.
+ 100% outer box packaging and corrugated cushions made from sustainably sourced certified and recycled fibers.
+ Automatic framing is a feature of Windows Studio and requires Windows 11 OS and a processor equipped with an NPU.
+ WWAN is an optional feature, requires factory configuration and separately purchased service contract. Check with service provider for coverage and availability in your area. 4G LTE not available on all products, in all regions.
+ USB-C® cables sold separately.
+Specification Footnotes
+ Not all features are available in all editions or versions of Windows. Systems may require upgraded and/or separately purchased hardware, drivers, software or BIOS update to take full advantage of Windows functionality. Windows is automatically updated and
+enabled. High speed internet and Microsoft account required. ISP fees may apply and additional requirements may apply over time for updates. See http://www.windows.com .
+ Multicore is designed to improve performance of certain software products. Not all customers or software applications will necessarily benefit from use of this technology. Performance and clock frequency will vary depending on application workload and
+your hardware and software configurations. Intel’s numbering, branding and/or naming is not a measurement of higher performance.
+ Processor speed denotes maximum performance mode; processors will run at lower speeds in battery optimization mode.
+ Intel® Turbo Boost performance varies depending on hardware, software and overall system configuration. See www.intel.com/technology/turboboost for more information.
+ Features and software that require a NPU may require may require software purchase, subscription or enablement by a software or platform provider, and third party software may have specific configuration or compatibility requirements. Performance varies
+by use, configuration, and other factors.
+ Due to the non-industry standard nature of some third-party memory modules, we recommend HP branded memory to ensure compatibility. If you mix memory speeds, the system will perform at the lower memory speed.
+ For storage drives, GB = 1 billion bytes. TB = 1 trillion bytes. Actual formatted capacity is less. Up to 30GB of disk is reserved for system recovery software.
+ Wi-Fi 6E requires a Wi-Fi 6E router, and Windows 11, to function in the 6GHz band. Availability of public wireless access points limited. Wi-Fi 6E is backwards compatible with prior 802.11 specs. And available in countries where Wi-Fi 6E is supported.
+ WWAN is an optional feature, requires factory configuration and separately purchased service contract. Check with service provider for coverage and availability in your area. 4G LTE not available on all products, in all regions.
+ LPWAN (also called Mobile Narrowband) support HP Protect & Trace with Wolf Connect service through the subscription term, but do not support mobile broadband use.
+ Miracast is a wireless technology your PC can use to project your screen to TVs, projectors, and streaming.
+ Intel® Graphics capabilities require system to be configured with Intel® Core™ Ultra 5 or Ultra 7 processors and dual channel memory. Single channel memory will only function as Intel® ARC graphics.
+ Integrated graphics depends on processor. NVIDIA® Optimus™ technology requires an Intel processor, plus an NVIDIA® GeForce® discrete graphics configuration and is available on Windows 10 Pro OS or higher. With NVIDIA® Optimus™ technology, full
+enablement of all discrete graphics video and display features may not be supported on all systems (e.g. OpenGL applications will run on the integrated GPU or the APU as the case may be).
+ Backlit keyboard is an optional feature.
+ WQXGA/WUXGA/FHD resolution content required to view WQXGA/WUXGA/FHD images.
+ Resolutions are dependent upon monitor capability, and resolution and color depth settings.
+ Actual brightness will be lower with touchscreen.
+ All specifications represent the typical specifications provided by HP's component manufacturers; actual performance may vary either higher or lower.
+ Requires Windows 11 and an NPU. Timing of feature delivery and availability varies by market and device. Requires Microsoft account to log in. Where Copilot in Windows is not available, the Copilot key will lead to the Bing search engine. See
+http://aka.ms/WindowsAIFeatures .
+ HP Tamper Lock must be enabled by the customer or your administrator.
+ HP Support Assistant is available on Windows. For more information, please visit www.support.hp.com/help/hp-support-assistant .
+ HP customers qualify for a 90 day trail of Miro, this offer ends September 2025. Complete terms and conditions are provided by Miro when accepting the offer.
+ HP Cloud Recovery is available for Z by HP, HP Elite and Pro desktops and laptops PCs with Intel® or AMD processors requires an open network connection. Note: You must back up important files, data, photos, videos, etc. before use to avoid loss of data. Detail
+please refer to: https://support.hp.com/us-en/document/c05115630 .
+ HP Connect for Microsoft Endpoint Manager is available from the Azure Market Place for HP Pro, Elite, Z and Point-of-Sale PCs managed with Microsoft Endpoint Manager. Subscription to Microsoft Endpoint Manager required and sold separately. Network
+connection required.
+ HP Manageability Integration Kit can be downloaded from http://www8.hp.com/us/en/ads/clientmanagement/overview.html .
+ HP Patch Assistant available on select HP PCs with the HP Manageability Kit that are managed through Microsoft System Center Configuration Manager.
+ HP Sure Admin requires HP G8 or newer platforms, Windows 10 or higher, HP BIOS, HP Manageability Kit or KMS Service from http://www.hp.com/go/clientmanagement and HP Sure Admin Local Access Authenticator smartphone app from the Android or
+Apple store.
+ HP Sure Click requires Windows 10 and higher. See https://bit.ly/2PrLT6A_SureClick for complete details.
+ HP Sure Recover is available on select HP PCs and requires Windows 10 or 11 and an open network connection. You must back up important files, data, photos, videos, etc. before using HP Sure Recover to avoid loss of data. HP Sure Recover Gen6 with
+Embedded Reimaging is an optional feature on select HP PCs which requires Windows 10 or 11 must be configured at purchase. You must back up important files, data, photos, videos, etc. before use to avoid loss of data.
+ HP Sure Run is available on select HP PCs and requires Windows 10 and higher.
+ HP Sure Start is available on select HP PCs and requires Windows 10 and higher.
+ Secured-Core PC Enable requires an Intel® vPro® , AMD Ryzen™ Pro processor or Qualcomm® processor with SD850 or higher and requires 8 GB or more system memory. Secured-core PC is enabled from the factory.
+ Absolute firmware module is shipped turned off and can only be activated with the purchase a license subscription and full activation of the software agent. License subscriptions can be purchased for terms ranging multiple years. Service is limited, check
+with Absolute for availability outside the U.S. Certain conditions apply. For full details visit: https://www.absolute.com/about/legal/agreements/absolute/
+ HP BIOSphere features may vary depending on the platform and configuration.
+ HP Secure Erase implements the methods outlined in the National Institute of Standards and Technology Special Publication 800-88r "Clear" sanitation method. HP Secure Erase does not support platforms with Intel® Optane™.
+ HP Fingerprint Reader is an optional feature that requires Windows 10 or 11 and must be configured at purchase.
+ For new batteries, actual battery Watt-hours (Wh) may differ from the design capacity and may have a full charge capacity that differs by up to 10, which is typical for lithium-ion batteries. Battery capacity naturally decreases over time and with use, depending
+on several factors such as battery health management settings, shelf life, temperature, environment, loaded apps, features, system configuration, and power settings.
+ Availability may vary by country.
+ Recharges up to 50% within 30 minutes when the system is off or in standby mode when used with the power adapter provided with the notebook. Power adapter minimum of 65 watts required for battery capacities 56Whr or less. Power adapter minimum of
+100 watts required for battery capacities greater than 56Whr and less than 83Whr. Power adapter minimum of 120 watts required for battery capacities greater than 83Whr and less than 100Whr. After charging has reached 90% capacity, charging speed will
+return to normal. Charging time may vary +/-10% due to System tolerance.
+ Based on US EPEAT® registration according to IEEE 1680.1-2018 EPEAT®. Status varies by country. Visit www.epeat.net for more information.
+ HP Easy Clean requires Windows 10 RS3 and higher and will disable the keyboard, touchscreen, and clickpad only. Ports are not disabled. See user guide for cleaning instructions.
+ HP Power Manager requires Windows 10 and higher and can be downloaded from the Microsoft Store. Depending on what version of HP Battery Health Manager (BHM) is available for your device, HP BHM may look at a number of factors to determine how to
+adjust battery charging over time to optimize battery health. HP BHM is preset to “Let HP Manage my Battery Charging” to allow the system to balance charging between battery health and battery duration. As Let HP Manage My Battery Charging adjusts
+charge capacity, the amount of run-time on battery will be reduced over time. HP may utilize BIOS updates to adjust BHM settings on select systems to optimize battery health and reduce exposure to those factors that can accelerate battery degradation. To
+update or change HP BHM settings and for complete details, see https://support.hp.com/us-en/document/ish_4449597-3519507-16
+ HP Services Scan is provided with Windows Update on select products and will check entitlement on each hardware device to determine if an HP TechPulse-enabled service has been purchased, and will download applicable software automatically. HP
+TechPulse is a telemetry and analytics platform that provides critical data around devices and applications. For full system requirements or to disable this feature, please visit http://www.hpdaas.com/requirements . Not applicable in China.
+ Hardware acceleration for CODEC H.265/HEVC (High Efficiency Video Coding) is disabled on this platform, including the current configuration and alternate options.
+ Molded pulp cushions made from 100% recycled wood fiber and organic materials.
+ 100% outer box packaging and corrugated cushions made from sustainably sourced certified and recycled fibers.
+ External power supplies, power cords, cables and peripherals are not Low Halogen. Service parts obtained after purchase may not be Low Halogen.
+ Percentage of ocean-bound plastic contained in each component varies by product.
+ Recycled plastic content percentage is based on the definition set in the IEEE 1680.1-2018 standard.
+ Hardware acceleration for CODEC H.265/HEVC (High Efficiency Video Coding) is disabled on this platform.
+ HP Wolf Pro Security Edition is available preloaded on select SKUs, and, depending on the HP product purchased, includes a license with a term length communicated to you at purchase and in your order confirmation email. The HP Wolf Pro Security Edition
+software is licensed under the license terms of the HP Wolf Security Software - End-User license Agreement (EULA) that can be found at: https://support.hp.com/us-en/document/ish_3875769-3873014-16 as that EULA is modified by the following: 7. Term. Unless
+otherwise terminated earlier pursuant to the terms contained in this EULA, the license for the HP Wolf Pro Security Edition is effective upon 4 months after the date the HP Product was shipped by HP and will continue for the term communicated to you at
+purchase and in your order confirmation email (“Initial Term”). At the end of the Initial Term you may either (a) purchase a renewal license for the HP Wolf Pro Security Edition from HP.com, HP Sales or an HP Channel Partner, or (b) continue using the standard
+versions of HP Sure Click and HP Sure Sense at no additional cost with no future software updates or HP Support. Notwithstanding the foregoing, the license shall expire no later than one year after the fixed term of the subject license ends.
+ HP Smart Support automatically collects the telemetry necessary upon initial boot of the product to deliver device-level configuration data and health insights and is available preinstalled on select products, thru HP Factory Configuration Services; or it can
+be downloaded. For more information about how to enable HP Smart Support or for download, please visit http://www.hp.com/smart-support .
+© Copyright 2024 HP Development Company, L.P. The information contained herein is subject to change without notice. The only warranties for HP products and services are set forth in the express warranty statements accompanying such products and
+services. Nothing herein should be construed as constituting an additional warranty. HP shall not be liable for technical or editorial errors or omissions contained herein. Intel, Core, Ultra and Arc are trademarks or registered trademarks of Intel Corporation or itssubsidiaries in the United States and other countries. NVIDIA, the NVIDIA logo are trademarks and/or registered trademarks of NVIDIA Corporation in the U.S. and other countries. Bluetooth is a trademark owned by its proprietor and used by HP Inc. under license.
+DisplayPort™ and the DisplayPort™ logo are trademarks owned by the Video Electronics Standards Association (VESA®) in the United States and other countries. USB Type-C® and USB-C® are registered trademarks of USB Implementers Forum. ENERGY STAR is a
+registered trademark of the U.S. Environmental Protection Agency. All other trademarks are the property of their respective owners.
+July 2024
+DOC-M
+1
+2
+3
+4
+5
+6
+8
+9
+10
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+56
+57
+

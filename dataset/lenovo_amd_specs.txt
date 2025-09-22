@@ -1,0 +1,403 @@
+OVERVIEW
+1. USB 3.2 Gen 1 5. USB-C 3.2 Gen 2
+2. Ethernet (RJ-45) 6. USB 3.2 Gen 1 (Always On)
+3. Kensington Nano Security Slot 7. HDMI
+4. USB-C 3.2 Gen 1 8. Headphone / microphone combo jack (3.5mm)
+ThinkPad E14 Gen 5 (AMD)
+PSREF
+Product Specifications
+Reference
+1 of 9ThinkPad E14 Gen 5 (AMD) - August 06 2025
+PERFORMANCE
+Processor
+Processor Family
+AMD Ryzen™ 3 / 5 / 7 Processor
+Processor**
+Processor Name Cores Threads Base Frequency Max Frequency Cache Processor Graphics
+AMD Ryzen™ 3 7330U 4 8 2.3GHz 4.3GHz 2MB L2 / 8MB L3 AMD Radeon™ Graphics
+AMD Ryzen™ 5 5625U 6 12 2.3GHz 4.3GHz 3MB L2 / 16MB L3 AMD Radeon™ Graphics
+AMD Ryzen™ 5 7430U 6 12 2.3GHz 4.3GHz 3MB L2 / 16MB L3 AMD Radeon™ Graphics
+AMD Ryzen™ 5 7530U 6 12 2.0GHz 4.5GHz 3MB L2 / 16MB L3 AMD Radeon™ Graphics
+AMD Ryzen™ 7 7730U 8 16 2.0GHz 4.5GHz 4MB L2 / 16MB L3 AMD Radeon™ Graphics
+Operating System
+Operating System**
+Windows® 11 Pro•
+Windows® 11 Home•
+Windows® 11 Home Single Language•
+Windows® 11 DG Windows® 10 Pro 64[1]•
+No preload operating system•
+Notes:
+[1] Windows® 11 DG Windows® 10 Pro 64 is for special bid only.
+Graphics
+Graphics
+Graphics Type Memory TGP Key Features
+AMD Radeon™ Graphics Integrated Shared Share CPU TDP DirectX® 12
+Monitor Support
+Monitor Support
+Supports up to 4 independent displays (native display and 3 external monitors via HDMI® and USB-C®) 
+• HDMI® supports up to 4096x2160@30Hz 
+• USB-C® supports up to 5120x2160@60Hz
+Chipset
+Chipset
+AMD SoC (System on Chip) platform
+Memory
+Max Memory[1]
+Up to 40GB (8GB soldered + 32GB SO-DIMM) DDR4-3200
+Memory Slots
+One memory soldered to systemboard, one DDR4 SO-DIMM slot, dual-channel capable
+Memory Type
+DDR4-3200
+Notes:
+[1] The max memory is based on the test results with current Lenovo® memory offerings.
+Storage
+Max Storage Support[1]
+Up to two drives, 2x M.2 SSD 
+ThinkPad E14 Gen 5 (AMD)
+PSREF
+Product Specifications
+Reference
+2 of 9ThinkPad E14 Gen 5 (AMD) - August 06 2025
+• M.2 2242 SSD up to 512GB 
+• M.2 2280 SSD up to 1TB
+Storage Slot[2]
+Two M.2 slots 
+• One M.2 2242 PCIe® 3.0 x4 slot 
+• One M.2 2280 PCIe® 3.0 x4 slot
+Storage Type***[3]
+Disk Type Interface Offering Security
+M.2 2242 SSD[4] PCIe® NVMe®, PCIe® 3.0 x4 128GB -
+M.2 2242 SSD PCIe® NVMe®, PCIe® 4.0 x4 256GB / 512GB Opal 2.0
+M.2 2280 SSD PCIe® NVMe®, PCIe® 4.0 x4 1TB Opal 2.0
+Notes:
+[1] The storage capacity supported is based on the test results with current Lenovo® storage offerings.
+[2] The actual data transfer rate of the following PCIe® interface also depends on the capabilities of the connected PCIe® 
+device. The listed values represent theoretical maximums. 
+PCIe® 3.0 (x2 / x4): 2 GB/s (16 Gbps) / 4 GB/s (32 Gbps); 
+PCIe® 4.0 (x2 / x4): 4 GB/s (32 Gbps) / 8 GB/s (64 Gbps); 
+PCIe® 5.0 (x2 / x4): 8 GB/s (64 Gbps) / 16 GB/s (128 Gbps).
+[3] The SSD with PCIe® 4.0x4 is downgraded to closer to PCIe® 3.0 x4 due to AMD platform limitations.
+[4] 128GB SSD is for special bid only.
+Removable Storage
+Card Reader
+No card reader
+Multi-Media
+Audio Chip
+High Definition (HD) Audio, Synaptic® CX11880 codec
+Speakers
+Stereo speakers, 2W x2, Dolby Atmos®
+Microphone
+Dual-microphone array, Dolby Voice®
+Camera**
+HD 720p, with privacy shutter, fixed focus•
+FHD 1080p + IR hybrid, with privacy shutter, fixed focus•
+FHD 1080p, with privacy shutter, fixed focus•
+Battery
+Battery**[1]
+47Wh Rechargeable Li-ion Battery, supports Rapid Charge (charge up to 80% in 1hr)•
+57Wh Rechargeable Li-ion Battery, supports Rapid Charge (charge up to 80% in 1hr)•
+Battery Life[2]
+Configuration 1 (max battery life) 
+MobileMark® 2018: up to 15.03 hr @200nits 
+JEITA 2.0: up to 20.85 hr @150nits 
+Local video playback: up to 19.56 hr @150nits 
+ 
+Alternate configuration 2 
+MobileMark® 2018: up to 13.73 hr @200nits 
+JEITA 2.0: up to 17.34 hr @150nits 
+Local video playback: up to 15.1 hr @150nits 
+ 
+Alternate configuration 3 
+MobileMark® 2018: up to 12.38 hr @200nits 
+JEITA 2.0: up to 14.37 hr @150nits 
+Local video playback: up to 15.2 hr @150nits
+ThinkPad E14 Gen 5 (AMD)
+PSREF
+Product Specifications
+Reference
+3 of 9ThinkPad E14 Gen 5 (AMD) - August 06 2025
+Notes:
+[1] Rapid charge is only guaranteed when the computer is turned off or in standby mode or in hibernation mode. When the 
+computer is powered on, the Charge Time will vary depending on system power consumption and AC adapter power.
+[2] Configuration 1 (max battery life): WUXGA (non-touch), AMD Ryzen™ 7 7730U, 8GB DDR4, Win 11, 57Wh battery, best 
+power efficiency power mode 
+Alternate configuration 2: WUXGA (touch), AMD Ryzen™ 5 7530U, 16GB DDR4, Win 11, 57Wh battery, best power 
+efficiency power mode 
+Alternate configuration 3: WUXGA (non-touch), AMD Ryzen™ 7 7730U, 8GB DDR4, Win 11, 47Wh battery, best power 
+efficiency power mode 
+ 
+All battery life claims are approximate maximum and based on results using MobileMark® 2018, JEITA 2.0, continuous 
+1080p local video playback (using default Media Player in Fullscreen mode with 150nits brightness and default volume 
+level), or Google Power Load Test (PLT) battery-life benchmark tests. 
+Actual battery life will vary depending on many factors such as product configuration, software, wireless functionality, 
+power management settings, and screen brightness. 
+The maximum capacity of the battery will decrease with time, ambient temperature and use. 
+Refer to Microsoft® link for more information about the Windows® Performance power slider.
+Power Adapter
+Power Adapter**[1]
+65W USB-C® (2-pin) AC adapter, supports PD 3.0, 100-240V, 50-60Hz•
+65W USB-C® (3-pin) AC adapter, supports PD 3.0, 100-240V, 50-60Hz•
+Notes:
+[1] AC adapter offerings depend on the country.
+DESIGN
+Display
+Display**[1]
+Size Resolution Touch Type Brightness Surface Aspect 
+Ratio
+Contrast 
+Ratio
+Color 
+Gamut
+Refresh 
+Rate
+Viewing 
+Angle 
+(L/R/U/D)
+Key Features
+14" WUXGA 
+(1920x1200)
+Non-
+touch IPS 300nits Anti-
+glare 16:10 800:1 45% 
+NTSC 60Hz 89° / 89° / 
+89° / 89°
+TÜV Low 
+Blue Light 
+(Software)
+14" WUXGA 
+(1920x1200)
+Multi-
+touch IPS 300nits Anti-
+glare 16:10 800:1 45% 
+NTSC 60Hz 89° / 89° / 
+89° / 89°
+TÜV Low 
+Blue Light 
+(Software)
+14" 2.2K 
+(2240x1400)
+Non-
+touch IPS 300nits Anti-
+glare 16:10 1500:1 100% 
+sRGB 60Hz 89° / 89° / 
+89° / 89°
+Eyesafe® 
+Certified 2.0
+Touchscreen
+On-cell multi-touch, supports 10-point touch•
+Non-touch•
+Screen-to-Body Ratio
+90%
+Notes:
+[1] IPS (in-plane switching) technology may refer to IPS, PLS, ADS, AHVA, AAS.
+Input Device
+Pen
+No support
+Keyboard
+6-row, spill-resistant, multimedia Fn keys with Unified Communications controls
+ThinkPad E14 Gen 5 (AMD)
+PSREF
+Product Specifications
+Reference
+4 of 9ThinkPad E14 Gen 5 (AMD) - August 06 2025
+Keyboard Backlight
+LED backlight•
+Non-backlight•
+UltraNav™
+TrackPoint® pointing device and Mylar® surface multi-touch 3-button Trackpad, 56 x 115 mm (2.24 x 4.53 inches)
+Mechanical
+Dimensions (WxDxH)[1]
+313 x 219.3 x 17.99 mm (12.32 x 8.63 x 0.71 inches)
+Weight[2]
+Models Weight
+Aluminium (top), PC-ABS (bottom) models Starting at 1.41 kg (3.11 lbs)
+Aluminium (top), aluminium (bottom) models Starting at 1.43 kg (3.15 lbs)
+Case Color**
+Arctic grey•
+Graphite black•
+Case Material**
+Aluminium (top), PC-ABS (bottom)•
+Aluminium (top), aluminium (bottom)•
+Notes:
+[1] The system dimensions may vary depending on configurations.
+[2] The system weight is approximate and based on results in Lenovo® lab, which varies depending on the source of 
+component, variance of the distribution of each component, and manufacturing process. It may not be the exact weight 
+for each specific model.
+CONNECTIVITY
+Network
+WLAN + Bluetooth®**
+Wi-Fi® 6, 802.11ax 2x2 Wi-Fi® + Bluetooth® 5.1, M.2 card[1]•
+MediaTek Wi-Fi® 6 MT7921, 802.11ax 2x2 Wi-Fi® + Bluetooth® 5.1 (Bluetooth® 5.3 hardware ready), M.2 card[2]•
+Realtek® Wi-Fi® 6 RTL8852BE, 802.11ax Dual Band 2x2 Wi-Fi® + Bluetooth® 5.1 (Bluetooth® 5.3 hardware ready), M.2 card
+[3]
+•
+Wi-Fi® 6E, 802.11ax 2x2 Wi-Fi® + Bluetooth® 5.1, M.2 card[4]•
+Realtek® Wi-Fi® 6E RTL8852CE, 802.11ax 2x2 Wi-Fi® + Bluetooth® 5.1 (Bluetooth® 5.3 hardware ready), M.2 card[5]•
+AMD Wi-Fi® 6E RZ616, 802.11ax 2x2 Wi-Fi® + Bluetooth® 5.1 (Bluetooth® 5.3 hardware ready), M.2 card[6]•
+WWAN
+No support
+SIM Card
+No physical SIM card inbox
+Ethernet
+Gigabit Ethernet, Realtek® RTL8111H-CG, 1x RJ-45, supports Wake-on-LAN
+NFC
+No support
+Notes:
+[1] Wi-Fi® 6 full features might be limited by country-level restrictions.
+[2], [3] Wi-Fi® 6 full features might be limited by country-level restrictions. 
+Bluetooth® 5.3 is hardware ready but may run at a lower version due to OS limitations.
+[4] Wi-Fi® 6E full features might be limited by country-level restrictions. 
+Wi-Fi® 6E is only enabled on Windows® 11 and operates as Wi-Fi® 6 with Windows® 10. 
+6GHz Wi-Fi® 6E operation is dependent on the support of the operating system, routers/APs/Gateways that support Wi-
+Fi® 6E, and the regional regulatory certifications & spectrum allocation.
+ThinkPad E14 Gen 5 (AMD)
+PSREF
+Product Specifications
+Reference
+5 of 9ThinkPad E14 Gen 5 (AMD) - August 06 2025
+[5], [6] Wi-Fi® 6E full features might be limited by country-level restrictions. 
+Wi-Fi® 6E is only enabled on Windows® 11 and operates as Wi-Fi® 6 with Windows® 10. 
+6GHz Wi-Fi® 6E operation is dependent on the support of the operating system, routers/APs/Gateways that support Wi-
+Fi® 6E, and the regional regulatory certifications & spectrum allocation. 
+Bluetooth® 5.3 is hardware ready but may run at a lower version due to OS limitations.
+Ports[1]
+Standard Ports
+1x USB 3.2 Gen 1•
+1x USB 3.2 Gen 1 (Always On)•
+1x USB-C® 3.2 Gen 1 (support data transfer, Power Delivery 3.0 and DisplayPort™ 1.4)•
+1x USB-C® 3.2 Gen 2 (support data transfer, Power Delivery 3.0 and DisplayPort™ 1.4)•
+1x HDMI® 1.4b•
+1x Headphone / microphone combo jack (3.5mm)•
+1x Ethernet (RJ-45)•
+Notes:
+[1] The transfer speed of following ports will vary and, depending on many factors, such as the processing speed of the 
+host device, file attributes and other factors related to system configuration and your operating environment, will be 
+slower than theoretical speed. 
+USB 2.0: 480 Mbit/s; 
+USB 3.2 Gen 1 (SuperSpeed USB 5Gbps, formerly USB 3.0 / USB 3.1 Gen 1): 5 Gbit/s; 
+USB 3.2 Gen 2 (SuperSpeed USB 10Gbps, formerly USB 3.1 Gen 2): 10 Gbit/s; 
+USB4® 20Gbps / USB 3.2 Gen 2x2 (SuperSpeed USB 20Gbps): 20 Gbit/s; 
+USB4® 40Gbps (USB 40Gbps): 40 Gbit/s; 
+Thunderbolt™ 3/4: 40 Gbit/s. 
+Thunderbolt™ 5: 80 Gbit/s (bidirectional), up to 120 Gbit/s in bandwidth boost mode for video-intensive applications.
+Docking
+Docking
+Various docking solutions supported via USB-C®. 
+For more compatible docking solutions, please visit Docking for ThinkPad® E14 Gen 5 (AMD)
+SECURITY & PRIVACY
+Security
+Security Chip**
+Firmware TPM 2.0 integrated in SoC•
+Discrete TPM 2.0, TCG certified, FIPS 140-2 certified•
+Physical Locks
+Kensington® Nano Security Slot™, 2.5 x 6 mm
+Smart Card Reader
+No smart card reader
+Fingerprint Reader
+Touch style fingerprint reader integrated in power button•
+No fingerprint reader•
+BIOS Security
+NVMe® password•
+Power-on password•
+Supervisor password•
+Self-healing BIOS•
+Other Security
+Camera privacy shutter•
+(Optional) IR camera for Windows® Hello (facial recognition)•
+ThinkShield•
+MANAGEABILITY
+ThinkPad E14 Gen 5 (AMD)
+PSREF
+Product Specifications
+Reference
+6 of 9ThinkPad E14 Gen 5 (AMD) - August 06 2025
+System Management
+System Management
+Non-DASH
+SERVICE
+Warranty
+Base Warranty**
+1-year mail-in service•
+1-year courier or carry-in service•
+1-year courier or carry-in with 2-year system board service (Korea only)•
+1-year limited onsite service•
+No base warranty•
+ACCESSORIES
+Bundled Accessories
+Bundled Accessories[1]
+None
+Notes:
+[1] For more compatible accessory solutions, please visit Accessories for ThinkPad® E14 Gen 5 (AMD).
+OPERATING REQUIREMENTS
+Operating Environment
+Temperature[1]
+Operating: 5°C (41°F) to 35°C (95°F)•
+Storage and transportation in original shipping package: -20°C (-4°F ) to 60°C (140°F)•
+Storage without package: 5°C (41°F) to 43°C (109°F)•
+Relative Humidity
+Operating: 8% to 95% at wet-bulb temperature 23°C (73°F)•
+Storage and transportation: 5% to 95% at wet-bulb temperature 27°C (81°F)•
+Altitude
+Maximum altitude (without pressurization): 3048 m (10,000 ft)
+Notes:
+[1] When you charge the battery, its temperature must be no lower than 10°C (50°F).
+ENVIRONMENTAL
+Sustainability
+Material[1]
+25% PCC recycled plastic used in the battery pack enclosure 
+30% PCC recycled plastic used in speaker enclosure 
+90% PCC recycled plastic used in standard 65W adapter 
+Low-temperature solder
+Notes:
+[1] PCC: Post Consumer Content, recycled materials from customers.
+CERTIFICATIONS
+ThinkPad E14 Gen 5 (AMD)
+PSREF
+Product Specifications
+Reference
+7 of 9ThinkPad E14 Gen 5 (AMD) - August 06 2025
+Green Certifications[1]
+Green Certifications[2]
+ENERGY STAR® 8.0•
+EPEAT™ Gold Registered[3]•
+ErP Lot 6/26•
+RoHS compliant•
+TCO Certified 9.0•
+Notes:
+[1] The items listed under the "Green Certifications" section may not only refer to certification but also registration or self-
+declaration. For ESG & regulatory compliance documents, please visit https://compliance.lenovo.com.
+[2] EPEAT™ registration and ENERGY STAR® certification are optional and only available on the models with preloaded 
+OS. Please visit epeat.net and energystar.gov for more information.
+[3] EPEAT™ is registered where applicable, please visit epeat.net for registration status by country.
+Other Certifications
+Mil-Spec Test
+MIL-STD-810H military test passed
+Other Certifications
+(Optional) Eyesafe® Certified 2.0•
+(Optional) TÜV Rheinland® Low Blue Light (Hardware Solution)•
+(Optional) TÜV Rheinland® Low Blue Light (Software Solution)•
+Feature with ** means that only one option listed under the feature can be configured on selected models. 
+Please refer to the model configuration for specific information.
+•
+Feature with *** means that one or more options listed under the feature can be configured on selected 
+models. Please refer to the model configuration for specific information.
+•
+Lenovo reserves the right to change specifications or other product information without notice. Lenovo is not 
+responsible for photographic or typographical errors. LENOVO PROVIDES THIS PUBLICATION “AS IS,” 
+WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING THE IMPLIED WARRANTIES 
+OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE. Some jurisdictions do not allow 
+disclaimer of express or implied warranties in certain transactions, therefore this disclaimer may not apply to 
+you.
+•
+The specifications on this page may not be available in all regions, and may be changed or updated without 
+notice.
+•
+ThinkPad E14 Gen 5 (AMD)
+PSREF
+Product Specifications
+Reference
+8 of 9ThinkPad E14 Gen 5 (AMD) - August 06 2025
+ThinkPad E14 Gen 5 (AMD)
+PSREF
+Product Specifications
+Reference
+9 of 9ThinkPad E14 Gen 5 (AMD) - August 06 2025
